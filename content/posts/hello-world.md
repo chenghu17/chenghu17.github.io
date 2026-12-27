@@ -10,7 +10,7 @@ ShowToc: true
 TocOpen: true
 ---
 
-欢迎！这个博客现在由 **Hugo + PaperMod** 驱动，风格类似 [Lilian Weng 的个人主页](https://lilianweng.github.io/)。
+欢迎！这个博客现在由 **Hugo + PaperMod** 驱动，重新开始更新。
 
 旧站（2018–2019 年，Hexo + NexT）的文章仍然保留在仓库的 Git 历史中；新站会记录接下来的学习与思考。
 

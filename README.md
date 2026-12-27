@@ -1,6 +1,6 @@
 # Chan's Blog（Hugo + PaperMod）
 
-个人博客新站，风格参考 [Lilian Weng 的个人主页](https://lilianweng.github.io/)（同样是 Hugo + PaperMod 主题），从 2018–2019 年的旧 Hexo 站点迁移而来。
+胡先生的个人博客：分享生活的点滴，记录技术的成长。本来无一物，何处惹尘 AI。
 
 - 线上地址：<https://chenghu17.github.io/>
 - 仓库：<https://github.com/chenghu17/chenghu17.github.io>
