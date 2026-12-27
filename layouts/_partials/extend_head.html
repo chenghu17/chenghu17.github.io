@@ -1,4 +1,8 @@
-{{- /* 自定义 <head> 内容：按需加载数学公式（MathJax） */ -}}
+{{- /* 自定义样式：字体与正文排版 */ -}}
+{{- $customCSS := resources.Get "css/custom.css" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $customCSS.RelPermalink }}" integrity="{{ $customCSS.Data.Integrity }}">
+
+{{- /* 按需加载数学公式（MathJax） */ -}}
 {{- if .Param "math" -}}
 {{- partial "math.html" . -}}
 {{- end -}}

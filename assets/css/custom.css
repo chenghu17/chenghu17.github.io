@@ -1,0 +1,101 @@
+/* ============================================================
+   字体与阅读体验优化
+   - 正文：系统中英文字体栈（macOS 为 SF Pro + 苹方），16px / 1.7 行高
+   - 文章内标题尺寸收敛，更接近参考站点的阅读密度
+   - 代码使用等宽字体栈
+   ============================================================ */
+
+:root {
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, "PingFang SC", "Hiragino Sans GB",
+        "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC",
+        "Source Han Sans SC", sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+        "Liberation Mono", "Courier New", monospace;
+}
+
+body {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+code,
+pre,
+kbd,
+samp {
+    font-family: var(--font-mono);
+}
+
+/* 文章页标题 */
+.post-title {
+    font-size: 34px;
+    line-height: 1.3;
+}
+
+/* 文章正文（PaperMod 使用 .md-content 包裹 Markdown 内容） */
+.md-content {
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+.md-content h1 {
+    margin: 28px auto 20px;
+    font-size: 28px;
+}
+
+.md-content h2 {
+    margin: 24px auto 16px;
+    font-size: 24px;
+}
+
+.md-content h3,
+.md-content h4,
+.md-content h5,
+.md-content h6 {
+    margin: 24px 0 16px;
+}
+
+.md-content h3 {
+    font-size: 18px;
+}
+
+.md-content h4 {
+    font-size: 16px;
+}
+
+.md-content table {
+    font-size: 14px;
+}
+
+.md-content blockquote {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* 列表页摘要 */
+.entry-content {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.first-entry .entry-content {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .post-title {
+        font-size: 28px;
+    }
+
+    .md-content h2 {
+        font-size: 22px;
+    }
+
+    .md-content h3 {
+        font-size: 17px;
+    }
+}

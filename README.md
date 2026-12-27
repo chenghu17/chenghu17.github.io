@@ -17,8 +17,7 @@
 │   ├── search.md                     # 搜索页
 │   └── posts/
 │       └── leetcode-summary.md       # LeetCode 刷题总结（AI 辅助整理）
-├── leetcode/                         # 旧站 LeetCode 题解 Markdown（243 篇，不参与构建）
-├── notes/                            # 旧站其他笔记 Markdown（37 篇，不参与构建）
+├── assets/css/custom.css             # 字体与正文排版优化
 ├── archetypes/posts.md               # hugo new 生成文章的模板
 ├── layouts/_partials/
 │   ├── extend_head.html              # 自定义 <head>（按需加载 MathJax）
@@ -31,13 +30,24 @@
 
 ## 旧站文章去向
 
-旧站（2018–2019，Hexo + NexT）的 280 篇文章已转换为 Markdown 并移出博客正文，方便后续重新整理：
+旧站（2018–2019，Hexo + NexT）的 280 篇文章已转换为 Markdown 并移出本仓库，统一存放在本地目录，方便后续整理：
 
-- `leetcode/`：243 篇 LeetCode 题解（保留原日期、分类、标签、代码块和摘要等信息）
-- `notes/`：37 篇其他旧笔记（机器学习、推荐系统、Python、面试题等）
-- 旧站原始 HTML 完整保留在 `legacy-hexo` 分支/tag 以及 Git 历史中
+- `/Users/rosythee/ai_space/leetcode/`：243 篇 LeetCode 题解
+- `/Users/rosythee/ai_space/notes/`：37 篇其他旧笔记（机器学习、推荐系统、Python、面试题等）
+- 旧站原始 HTML 完整保留在本仓库的 `legacy-hexo` 分支/tag，以及 Git 历史中
 - `content/posts/` 目前只保留一篇由 AI 根据旧题解汇总整理的 [`leetcode-summary.md`](content/posts/leetcode-summary.md)，文中已标注由 AI 辅助生成
 - 旧站原有链接（如 `/2018/05/17/DecisionTree/`）随文章移出博客后不再发布；如需恢复某篇，把对应 Markdown 放回 `content/posts/` 即可（原 `url` 字段会保留旧路径）
+
+## 字体与排版
+
+默认主题正文为 18px、文章内二级/三级标题偏大，中文长文阅读密度较高。项目通过 `assets/css/custom.css` 覆盖了默认样式：
+
+- 正文 16px、行高 1.7–1.75，更适合中文阅读
+- 系统中英文字体栈：`-apple-system` + `PingFang SC` / `Hiragino Sans GB` / `Microsoft YaHei` / `Noto Sans CJK SC`
+- 文章内标题收敛为 28 / 24 / 18px，与列表页密度更一致
+- 代码使用系统等宽字体栈（SF Mono / Menlo / Consolas）
+
+修改 `assets/css/custom.css` 后重新构建即可生效。
 
 ## 本地开发
 

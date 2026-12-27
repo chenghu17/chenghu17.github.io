@@ -12,7 +12,7 @@ TocOpen: true
 
 > **AI 辅助生成说明**
 >
-> 本文由 **AI 基于旧博客 2018 年 4 月至 2019 年 3 月期间的 LeetCode 刷题笔记自动汇总、归纳生成**，并非逐题搬运原始题解，内容可能存在遗漏、错误或表述不准确之处，仅供个人复习参考；请以原题描述和自己的原始笔记为准。原始 Markdown 题解已从博客正文移出，统一保存在仓库根目录的 [`leetcode/`](https://github.com/chenghu17/chenghu17.github.io/tree/master/leetcode) 目录中。
+> 本文由 **AI 基于旧博客 2018 年 4 月至 2019 年 3 月期间的 LeetCode 刷题笔记自动汇总、归纳生成**，并非逐题搬运原始题解，内容可能存在遗漏、错误或表述不准确之处，仅供个人复习参考；请以原题描述和自己的原始笔记为准。原始 Markdown 题解已从博客正文移出，仅作本地个人归档，不再公开发布。
 
 ## 一、整体回顾
 
@@ -222,4 +222,4 @@ Single Number、Missing Number、Sum of Two Integers、Power of Two、Power of T
 
 ---
 
-> **再次说明**：本文为 **AI 辅助整理/生成** 的刷题总结，仅基于历史笔记做归纳，不代表每题的最优解，也可能存在错误；原始逐题 Markdown 已移至仓库根目录 [`leetcode/`](https://github.com/chenghu17/chenghu17.github.io/tree/master/leetcode)，供后续自行整理。
+> **再次说明**：本文为 **AI 辅助整理/生成** 的刷题总结，仅基于历史笔记做归纳，不代表每题的最优解，也可能存在错误；原始逐题 Markdown 已移出博客仓库，供后续自行整理。
