@@ -117,7 +117,7 @@ $$
 │   ├── about.md                      # 关于页
 │   ├── archives.md                   # 归档页
 │   ├── search.md                     # 搜索页
-│   └── posts/                        # 博客文章（Markdown）
+│   └── posts/                        # 博客文章（Markdown，含迁移的旧文章）
 ├── archetypes/posts.md               # hugo new 生成文章的模板
 ├── layouts/_partials/
 │   ├── extend_head.html              # 自定义 <head>（按需加载 MathJax）
@@ -128,15 +128,12 @@ $$
 └── .github/workflows/deploy.yml      # GitHub Actions 自动部署
 ```
 
-## 旧 Hexo 站点
+## 旧 Hexo 站点迁移
 
-- 迁移前的完整历史已打上 tag **`legacy-hexo`**：GitHub 仓库页面切换 Tag 即可浏览旧站源码；本地可 `git checkout legacy-hexo` 查看，再 `git checkout master` 切回。
-- 旧站共有 **280 篇文章**，仓库里只有 Hexo 渲染后的 HTML，没有 Markdown 源文件。处理方式：
-  1. 作为归档保留，不迁移；
-  2. 挑重要文章，打开旧页面复制正文，新建 Markdown 粘贴即可；
-  3. 如需保留旧链接（如 `/2018/05/17/DecisionTree/`），可在文章 front matter 里加 `aliases: ["/2018/05/17/DecisionTree/"]`；
-  4. 如想全部迁移或把旧站挂到子域名长期保留，可以再让我帮忙批量转换 / 配置。
-- 想临时恢复旧站：把 Pages 的 Source 改回 `Deploy from a branch`，选择 `legacy-hexo` 的根目录（会影响新站，不推荐）。
+- 旧站（2018–2019，Hexo + NexT）的 **280 篇文章已全部转换为 Hugo Markdown**，放在 `content/posts/`（文件名形如 `2018-05-17-DecisionTree.md`），日期、分类、标签、代码块、图片和摘要均已保留。
+- 旧链接路径保持不变（例如 `/2018/05/17/DecisionTree/`），通过在 front matter 中设置 `url` 实现。
+- 旧站的原始 HTML 仍完整保留在 `legacy-hexo` 分支/tag 中，迁移前的 Git 历史也未改写。
+- 旧文章中的图片是外部图床链接（sinaimg），如果原链接日后失效，图片可能无法显示。
 
 ## 常用配置位置
 
