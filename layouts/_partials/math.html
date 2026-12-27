@@ -1,0 +1,17 @@
+{{- /* MathJax v3
+     在文章 front matter 中设置 math: true 即可渲染 $...$ 与 $$...$$。
+     跳过 code/pre 标签，避免代码示例里的美元符号被误解析。 */ -}}
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true,
+      tags: 'ams'
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>

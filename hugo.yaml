@@ -1,0 +1,142 @@
+# ============================================================
+#  站点配置（Hugo + PaperMod）
+#  本地预览：hugo server -D  ->  http://localhost:1313
+#  修改后直接 commit + push 即可自动部署
+# ============================================================
+
+baseURL: "https://chenghu17.github.io/"
+title: "Chan's Blog"
+theme: PaperMod
+
+locale: "zh-CN"
+defaultContentLanguage: "zh"
+hasCJKLanguage: true
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+enableEmoji: true
+pygmentsUseClasses: true
+mainSections: ["posts"]
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+pagination:
+  pagerSize: 10
+
+# 首页需要输出 JSON，供站内搜索使用
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+  section:
+    - HTML
+    - RSS
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true # 允许在 Markdown 里写原始 HTML
+  highlight:
+    noClasses: false
+    codeFences: true
+    guessSyntax: true
+    lineNos: false
+    style: monokai
+  tableOfContents:
+    startLevel: 2
+    endLevel: 4
+
+menu:
+  main:
+    - name: 文章
+      url: posts/
+      weight: 10
+    - name: 归档
+      url: archives/
+      weight: 20
+    - name: 搜索
+      url: search/
+      weight: 30
+    - name: 标签
+      url: tags/
+      weight: 40
+    - name: 关于
+      url: about/
+      weight: 50
+
+params:
+  env: production
+  description: "欢迎来到胡先生的个人博客：分享生活的点滴，记录技术的成长。"
+  author: "Cheng Hu"
+
+  # 亮色 / 暗色主题：auto / light / dark
+  defaultTheme: auto
+  disableThemeToggle: false
+
+  ShowReadingTime: true
+  ShowShareButtons: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowRssButtonInSectionTermList: true
+  ShowAllPagesInArchive: true
+  ShowPageNums: true
+  ShowToc: true
+  TocOpen: false
+
+  # 首页自我介绍（Home-Info 模式），支持 Markdown
+  homeInfoParams:
+    Title: "👋 欢迎来到 Chan's Blog"
+    Content: |
+      我是 Cheng Hu（胡先生）。本来无一物，何处惹尘 AI。
+
+      这里记录我在 **机器学习、推荐系统、算法与工程实践** 方面的学习笔记，也会分享生活中的点滴。
+
+      可以在 [关于](/about/) 页面了解更多，或通过下方图标联系我。
+
+  # 社交图标：可用名称见 https://github.com/adityatelange/hugo-PaperMod/wiki/Icons
+  socialIcons:
+    - name: github
+      title: GitHub
+      url: "https://github.com/chenghu17"
+    - name: email
+      title: 邮箱
+      url: "mailto:mrhu666@163.com"
+    - name: rss
+      title: RSS 订阅
+      url: "/index.xml"
+    # 想加 Google Scholar / 知乎 / 微信等，取消注释并改成你的链接：
+    # - name: googlescholar
+    #   title: Google Scholar
+    #   url: "https://scholar.google.com/citations?user=xxxx"
+    # - name: zhihu
+    #   title: 知乎
+    #   url: "https://www.zhihu.com/people/xxxx"
+
+  # 站内搜索（PaperMod 自带，无需第三方服务）
+  search:
+    fields: ["title", "tags", "content"]
+    contentLength: 0
+    limit: 20
+    fuzzy: true
+
+  # 文章底部「编辑本文」链接
+  editPost:
+    URL: "https://github.com/chenghu17/chenghu17.github.io/blob/master/content"
+    Text: "编辑本文"
+    appendFilePath: true
+
+  assets:
+    disableHLJS: true
+    theme_color: "#2e2e33"
+
+  cover:
+    hidden: true # 默认隐藏封面图
+    hiddenInList: false
+
+  # 数学公式：默认关闭；单篇文章在 front matter 里设置 math: true 即可启用
+  math: false
